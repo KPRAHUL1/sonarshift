@@ -17,6 +17,7 @@ import { runFixerForItem } from "./agents/fixer.js";
 import { runScoutAgent } from "./agents/scout.js";
 import { runVerifierForItem } from "./agents/verifier.js";
 import { RunLogger } from "./logging/runLogger.js";
+import { fetchQualityGateStatus } from "./services/sonarqube.js";
 import { isTerminalStep, ShiftCheckpointStore } from "./state/checkpoint.js";
 import type { ShiftConfig, ShiftState } from "./types.js";
 
@@ -99,6 +100,12 @@ export async function runNightShift(
     name: "sonarshift_scout",
     description: "Scout open SonarQube issues and queue safe tasks.",
     execute: async (): Promise<JsonObject> => {
+      if (!config.dryRun && !state.qualityGateBefore) {
+        try {
+          state.qualityGateBefore = await fetchQualityGateStatus(config);
+          await store.save(state);
+        } catch {}
+      }
       state = await runScoutAgent({ config, state, store, logger });
       return { queuedCount: state.items.length };
     },
@@ -120,6 +127,12 @@ export async function runNightShift(
         const fixed = await runFixerForItem({ config, state, item, store, logger });
         await runVerifierForItem({ config, state, item: fixed, store, logger });
         processed += 1;
+      }
+      if (!config.dryRun) {
+        try {
+          state.qualityGateAfter = await fetchQualityGateStatus(config);
+          await store.save(state);
+        } catch {}
       }
       return { processed };
     },

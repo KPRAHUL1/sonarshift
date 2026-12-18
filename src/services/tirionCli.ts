@@ -55,12 +55,16 @@ export async function runTirionHeadless(options: {
   }
 
   return new Promise((resolve) => {
-    const child = spawn(options.tirionBin, ["--prompt", options.prompt], {
-      cwd: options.cwd,
-      shell: false,
-      windowsHide: true,
-      stdio: ["ignore", "pipe", "pipe"],
-    });
+    const child = spawn(
+      options.tirionBin,
+      ["--prompt", options.prompt, "--mode", "build", "--prompt-permission-mode", "auto-approve-ask"],
+      {
+        cwd: options.cwd,
+        shell: false,
+        windowsHide: true,
+        stdio: ["ignore", "pipe", "pipe"],
+      },
+    );
 
     let stdout = "";
     let stderr = "";

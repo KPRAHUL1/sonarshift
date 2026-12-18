@@ -62,6 +62,28 @@ export async function generateMorningReport(params: {
     lines.push(`- **Still in progress:** ${inProgress.length} issue(s)`);
   }
 
+  lines.push("", "## Quality Gate Summary");
+  if (state.qualityGateBefore || state.qualityGateAfter) {
+    const beforeStatus = state.qualityGateBefore?.status ?? "N/A";
+    const afterStatus = state.qualityGateAfter?.status ?? "N/A";
+    lines.push(`- **Quality Gate Before:** \`${beforeStatus}\``);
+    lines.push(`- **Quality Gate After:** \`${afterStatus}\``);
+    if (state.qualityGateBefore?.conditions && state.qualityGateBefore.conditions.length > 0) {
+      lines.push("  - Conditions (Before):");
+      for (const c of state.qualityGateBefore.conditions) {
+        lines.push(`    - \`${c.metricKey}\`: \`${c.status}\` (actual: \`${c.actualValue ?? "N/A"}\`, threshold: \`${c.errorThreshold ?? "N/A"}\`)`);
+      }
+    }
+    if (state.qualityGateAfter?.conditions && state.qualityGateAfter.conditions.length > 0) {
+      lines.push("  - Conditions (After):");
+      for (const c of state.qualityGateAfter.conditions) {
+        lines.push(`    - \`${c.metricKey}\`: \`${c.status}\` (actual: \`${c.actualValue ?? "N/A"}\`, threshold: \`${c.errorThreshold ?? "N/A"}\`)`);
+      }
+    }
+  } else {
+    lines.push("- Quality gate before/after snapshots were not recorded this shift.");
+  }
+
   lines.push("", "## Pull Requests & Verified Branches");
   if (opened.length === 0) {
     lines.push("- None merged/opened this shift.");

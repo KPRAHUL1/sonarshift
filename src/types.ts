@@ -70,6 +70,8 @@ export interface ShiftState {
   scoutCompleted: boolean;
   items: IssueWorkItem[];
   crashRecoveries: CrashRecoveryEvent[];
+  qualityGateBefore?: SonarQualityGateStatus;
+  qualityGateAfter?: SonarQualityGateStatus;
   readonly metadata: {
     readonly projectKey: string;
     readonly targetRepoPath: string;

@@ -70,6 +70,45 @@ function buildAuthHeaders(token: string): Record<string, string> {
   };
 }
 
+async function fetchWithRetry(
+  url: URL,
+  token: string,
+  fetchImpl: typeof fetch,
+  maxAttempts = 3,
+  initialDelayMs = 1000,
+): Promise<Response> {
+  let attempt = 1;
+  let delay = initialDelayMs;
+
+  while (true) {
+    try {
+      const response = await fetchImpl(url, {
+        headers: buildAuthHeaders(token),
+      });
+
+      // Transient server errors (5xx) or rate limits (429) -> retry with exponential backoff
+      if ((response.status >= 500 && response.status <= 599) || response.status === 429) {
+        if (attempt < maxAttempts) {
+          attempt += 1;
+          await new Promise((resolve) => setTimeout(resolve, delay));
+          delay *= 2;
+          continue;
+        }
+      }
+      return response;
+    } catch (err) {
+      // Network errors (DNS, timeout, ECONNRESET) -> retry with exponential backoff
+      if (attempt < maxAttempts) {
+        attempt += 1;
+        await new Promise((resolve) => setTimeout(resolve, delay));
+        delay *= 2;
+        continue;
+      }
+      throw err;
+    }
+  }
+}
+
 /**
  * Fetches unresolved issues from SonarQube / SonarQube Cloud for the configured project.
  */
@@ -85,9 +124,7 @@ export async function fetchOpenSonarIssues(
     url.searchParams.set("organization", config.sonarOrganization);
   }
 
-  const response = await fetchImpl(url, {
-    headers: buildAuthHeaders(config.sonarToken),
-  });
+  const response = await fetchWithRetry(url, config.sonarToken, fetchImpl);
 
   if (!response.ok) {
     throw new Error(`SonarQube issues request failed (${response.status} ${response.statusText})`);
@@ -122,9 +159,7 @@ export async function fetchQualityGateStatus(
     url.searchParams.set("branch", branch);
   }
 
-  const response = await fetchImpl(url, {
-    headers: buildAuthHeaders(config.sonarToken),
-  });
+  const response = await fetchWithRetry(url, config.sonarToken, fetchImpl);
 
   if (!response.ok) {
     throw new Error(`SonarQube quality gate request failed (${response.status} ${response.statusText})`);

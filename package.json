@@ -9,11 +9,13 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "preflight": "tsx src/index.ts preflight",
     "start": "tsx src/index.ts start",
     "resume": "tsx src/index.ts resume",
     "schedule": "tsx src/index.ts schedule",
     "report": "tsx src/index.ts report",
     "status": "tsx src/index.ts status",
+    "demo:pull-the-plug": "tsx src/index.ts demo-pull-the-plug",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage"
   },

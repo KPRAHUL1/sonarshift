@@ -40,6 +40,63 @@ async function main(): Promise<void> {
     return;
   }
 
+  if (command === "preflight") {
+    const { runPreflightChecks } = await import("./services/preflight.js");
+    console.log("Running SonarShift preflight checks...");
+    const report = await runPreflightChecks(effectiveConfig);
+    for (const c of report.checks) {
+      const icon = c.passed ? "✔" : "✖";
+      console.log(`  ${icon} ${c.name}: ${c.message}`);
+    }
+    if (!report.allPassed) {
+      console.error("\nPreflight checks failed.");
+      process.exitCode = 1;
+    } else {
+      console.log("\nAll preflight checks passed successfully.");
+    }
+    return;
+  }
+
+  if (command === "demo-pull-the-plug") {
+    console.log("=== SonarShift Demo: Pull-the-Plug Crash Resilience ===");
+    const store = new ShiftCheckpointStore(effectiveConfig.stateDir);
+    const state = await store.createShift(effectiveConfig, "shift-demo-crash");
+    state.items.push({
+      issue: {
+        key: "DEMO-1",
+        rule: "typescript:S1481",
+        severity: "MAJOR",
+        type: "CODE_SMELL",
+        component: "demo:src/example.ts",
+        filePath: "src/example.ts",
+        line: 10,
+        message: "Unused variable demo",
+        effortMinutes: 5,
+        tags: [],
+      },
+      currentStep: "tirion_patched",
+      completedSteps: ["queued", "branched", "tirion_patched"],
+      branchName: "nightshift/demo-1",
+      attempts: 1,
+      updatedAt: new Date().toISOString(),
+    });
+    await store.save(state);
+    console.log(`Saved active shift ${state.shiftId} with 1 issue at step "tirion_patched" (PID ${state.pid}).`);
+    console.log("Simulating process crash & immediate resume (`npm run resume`)...");
+    const reopenedStore = new ShiftCheckpointStore(effectiveConfig.stateDir);
+    const resumed = await reopenedStore.resumeOrNull();
+    if (resumed && resumed.recovery) {
+      console.log(`\nCrash recovered successfully!`);
+      console.log(`  - Previous PID: ${resumed.recovery.previousPid}`);
+      console.log(`  - Current PID: ${resumed.recovery.currentPid}`);
+      console.log(`  - Resumed issue: ${resumed.recovery.resumedIssueKey} from step "${resumed.recovery.resumedFromStep}"`);
+      console.log(`  - Completed issues preserved: ${resumed.recovery.completedIssuesPreserved}`);
+    } else {
+      console.log("No active shift found to resume.");
+    }
+    return;
+  }
+
   if (command === "report") {
     const store = new ShiftCheckpointStore(effectiveConfig.stateDir);
     const state = await store.load();
