@@ -1,0 +1,41 @@
+{
+  "name": "sonarshift",
+  "version": "1.0.0",
+  "description": "Autonomous overnight tech-debt & quality-gate crew built with Tirion and running on Future AGI Omega.",
+  "type": "module",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/index.ts start",
+    "resume": "tsx src/index.ts resume",
+    "schedule": "tsx src/index.ts schedule",
+    "report": "tsx src/index.ts report",
+    "status": "tsx src/index.ts status",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "omega",
+    "tirion",
+    "sonarqube",
+    "agents",
+    "nightshift"
+  ],
+  "author": "Rahul K",
+  "license": "MIT",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.5.0",
+    "@future-agi/omega-memory": "^1.5.0",
+    "@future-agi/omega-sdk": "^1.5.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
