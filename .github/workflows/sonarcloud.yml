@@ -31,7 +31,6 @@ jobs:
         run: npm test
 
       - name: SonarQube Scan
-        if: ${{ secrets.SONAR_TOKEN != '' }}
         uses: SonarSource/sonarqube-scan-action@v5
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
