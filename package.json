@@ -16,8 +16,8 @@
     "report": "tsx src/index.ts report",
     "status": "tsx src/index.ts status",
     "demo:pull-the-plug": "tsx src/index.ts demo-pull-the-plug",
-    "test": "vitest run",
-    "test:coverage": "vitest run --coverage"
+    "test": "vitest run tests",
+    "test:coverage": "vitest run tests --coverage"
   },
   "keywords": [
     "omega",
