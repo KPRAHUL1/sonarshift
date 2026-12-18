@@ -22,7 +22,7 @@ jobs:
           cache: "npm"
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Build TypeScript
         run: npm run build
@@ -30,7 +30,6 @@ jobs:
       - name: Run Vitest suite
         run: npm test
 
-      - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@v5
-        env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      # SonarQube Cloud Automatic Analysis is enabled on this repository.
+      # Automatic analysis handles SonarQube Cloud scanning automatically,
+      # so the manual sonarqube-scan-action step is omitted here to avoid conflicts and unpinned-SHA warnings.

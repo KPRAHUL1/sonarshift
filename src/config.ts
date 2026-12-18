@@ -39,7 +39,14 @@ export function loadConfig(workspaceRoot: string = process.cwd()): ShiftConfig {
     targetRepoPath,
     targetBaseBranch: process.env.TARGET_BASE_BRANCH || "main",
     targetTestCommand: process.env.TARGET_TEST_COMMAND || "npm test",
-    sonarHostUrl: (process.env.SONAR_HOST_URL || "https://sonarcloud.io").replace(/\/+$/, ""),
+    sonarHostUrl: (function(s) {
+      if (!s) return "https://sonarcloud.io";
+      let i = s.length;
+      while (i > 0 && s.charCodeAt(i - 1) === 47) {
+        i--;
+      }
+      return s.slice(0, i);
+    })(process.env.SONAR_HOST_URL),
     sonarToken: process.env.SONAR_TOKEN || "",
     sonarProjectKey: process.env.SONAR_PROJECT_KEY || "sonarshift-demo",
     sonarOrganization: process.env.SONAR_ORGANIZATION || undefined,

@@ -43,14 +43,42 @@ export function parseEffortMinutes(effort: string | undefined): number | undefin
     return undefined;
   }
   let total = 0;
-  const hoursMatch = /(\d+)h/.exec(effort);
-  const minsMatch = /(\d+)min/.exec(effort);
-  if (hoursMatch) {
-    total += Number.parseInt(hoursMatch[1], 10) * 60;
+  let i = 0;
+  const len = effort.length;
+
+  while (i < len) {
+    // Skip whitespace or non-digit chars
+    while (i < len && (effort.charCodeAt(i) < 48 || effort.charCodeAt(i) > 57)) {
+      i++;
+    }
+    if (i >= len) break;
+
+    // Parse number
+    let num = 0;
+    while (i < len && effort.charCodeAt(i) >= 48 && effort.charCodeAt(i) <= 57) {
+      num = num * 10 + (effort.charCodeAt(i) - 48);
+      i++;
+    }
+
+    // Check unit following number
+    // Skip optional spaces
+    while (i < len && effort.charCodeAt(i) === 32) {
+      i++;
+    }
+    if (i < len && effort.charCodeAt(i) === 104) {
+      // 'h'
+      total += num * 60;
+      i++;
+    } else if (i + 2 < len && effort.charCodeAt(i) === 109 && effort.charCodeAt(i + 1) === 105 && effort.charCodeAt(i + 2) === 110) {
+      // 'min'
+      total += num;
+      i += 3;
+    } else {
+      // default or unrecognized unit, just add num or ignore? Usually h or min.
+      total += num;
+    }
   }
-  if (minsMatch) {
-    total += Number.parseInt(minsMatch[1], 10);
-  }
+
   return total > 0 ? total : undefined;
 }
 
