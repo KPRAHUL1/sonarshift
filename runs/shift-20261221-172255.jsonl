@@ -1,0 +1,488 @@
+{"timestamp":"2026-12-21T17:22:55.837Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Starting shift shift-20261221-172255 for project \"KPRAHUL1_sonarshift\" (duration=6h, dryRun=false)"}
+{"timestamp":"2026-12-21T17:22:55.847Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:22:55.851Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:22:56.399Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:22:56.781Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:22:56.785Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:22:57.037Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:22:57.043Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:22:57.055Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:22:57.110Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 1 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:23:57.145Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:23:57.146Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:23:57.151Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:23:59.106Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:23:59.110Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:23:59.629Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:23:59.634Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:23:59.637Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:23:59.696Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 2 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:24:59.742Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:24:59.743Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:24:59.747Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:25:00.793Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:25:00.797Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:25:01.522Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:25:01.526Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:25:01.530Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:25:01.591Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 3 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:26:01.622Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:26:01.623Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:26:01.629Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:26:02.912Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:26:02.916Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:26:03.279Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:26:03.284Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:26:03.287Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:26:03.356Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 4 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:27:03.402Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:27:03.403Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:27:03.407Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:27:04.421Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:27:04.425Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:27:04.771Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:27:04.775Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:27:04.778Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:27:04.839Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 5 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:28:04.885Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:28:04.887Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:28:04.891Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:28:05.615Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:28:05.618Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:28:05.984Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:28:05.988Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:28:05.992Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:28:06.063Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 6 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:29:06.109Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:29:06.110Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:29:06.115Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:29:06.959Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:29:06.964Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:29:07.236Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:29:07.240Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:29:07.244Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:29:07.305Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 7 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:30:07.359Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:30:07.360Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:30:07.364Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:30:08.443Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:30:08.447Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:30:08.815Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:30:08.819Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:30:08.823Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:30:08.896Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 8 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:31:08.937Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:31:08.938Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:31:08.942Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:31:10.118Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:31:10.122Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:31:10.848Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:31:10.853Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:31:10.856Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:31:10.918Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 9 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:32:10.962Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:32:10.963Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:32:10.968Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:32:12.326Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:32:12.330Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:32:12.673Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:32:12.677Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:32:12.681Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:32:12.743Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 10 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:33:12.775Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:33:12.780Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:33:12.785Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:33:13.360Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:33:13.364Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:33:13.643Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:33:13.648Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:33:13.652Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:33:13.714Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 11 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:34:13.748Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:34:13.749Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:34:13.754Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:34:15.112Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:34:15.116Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:34:15.596Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:34:15.600Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:34:15.604Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:34:15.659Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 12 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:35:15.696Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:35:15.696Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:35:15.701Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:35:16.733Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:35:16.737Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:35:17.189Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:35:17.194Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:35:17.198Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:35:17.253Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 13 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:36:17.283Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:36:17.284Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:36:17.293Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:36:18.474Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:36:18.478Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:36:18.796Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:36:18.801Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:36:18.804Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:36:18.869Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 14 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:37:18.901Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:37:18.901Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:37:18.906Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:37:19.649Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:37:19.653Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:37:20.034Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:37:20.039Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:37:20.042Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:37:20.103Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 15 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:38:20.143Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:38:20.143Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:38:20.148Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:38:21.478Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:38:21.482Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:38:22.030Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:38:22.034Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:38:22.038Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:38:22.094Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 16 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:39:22.133Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:39:22.134Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:39:22.138Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:39:23.292Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:39:23.296Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:39:24.072Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:39:24.077Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:39:24.080Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:39:24.143Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 17 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:40:24.194Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:40:24.195Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:40:24.199Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:40:24.789Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:40:24.793Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:40:25.193Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:40:25.197Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:40:25.202Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:40:25.273Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 18 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:41:25.311Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:41:25.311Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:41:25.316Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:41:25.991Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:41:25.995Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:41:26.269Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:41:26.274Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:41:26.277Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:41:26.334Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 19 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:42:26.373Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:42:26.374Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:42:26.378Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:42:27.112Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:42:27.115Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:42:27.436Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:42:27.440Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:42:27.444Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:42:27.513Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 20 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:43:27.561Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:43:27.562Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:43:27.567Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:43:28.302Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:43:28.305Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:43:28.715Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:43:28.720Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:43:28.724Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:43:28.803Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 21 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:44:28.841Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:44:28.842Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:44:28.852Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:44:29.512Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:44:29.517Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:44:29.995Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:44:29.999Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:44:30.003Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:44:30.067Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 22 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:45:30.112Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:45:30.113Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:45:30.117Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:45:31.296Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:45:31.300Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:45:31.635Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:45:31.640Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:45:31.644Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:45:31.708Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 23 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:46:31.755Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:46:31.756Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:46:31.760Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:46:32.489Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:46:32.492Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:46:32.826Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:46:32.830Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:46:32.833Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:46:32.900Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 24 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:47:32.933Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:47:32.934Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:47:32.939Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:47:33.516Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:47:33.520Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:47:33.806Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:47:33.810Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:47:33.814Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:47:33.872Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 25 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:48:33.917Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:48:33.918Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:48:33.922Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:48:34.690Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:48:34.694Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:48:35.130Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:48:35.134Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:48:35.138Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:48:35.203Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 26 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:49:35.239Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:49:35.239Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:49:35.244Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:49:36.135Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:49:36.138Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:49:36.571Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:49:36.575Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:49:36.579Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:49:36.639Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 27 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:50:36.678Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:50:36.678Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:50:36.684Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:50:37.680Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:50:37.684Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:50:38.164Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:50:38.168Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:50:38.171Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:50:38.230Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 28 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:51:38.260Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:51:38.260Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:51:38.265Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:51:39.068Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:51:39.072Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:51:39.383Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:51:39.388Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:51:39.391Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:51:39.452Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 29 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:52:39.490Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:52:39.491Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:52:39.496Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:52:40.292Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:52:40.295Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:52:40.598Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:52:40.602Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:52:40.607Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:52:40.668Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 30 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:53:40.704Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:53:40.704Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:53:40.716Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:53:41.283Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:53:41.287Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:53:41.686Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:53:41.693Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:53:41.698Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:53:41.784Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 31 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:54:41.833Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:54:41.835Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:54:41.843Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:54:42.522Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:54:42.526Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:54:42.816Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:54:42.820Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:54:42.823Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:54:42.895Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 32 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:55:42.946Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:55:42.947Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:55:42.951Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:55:43.788Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:55:43.793Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:55:44.050Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:55:44.055Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:55:44.060Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:55:44.140Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 33 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:56:44.178Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:56:44.179Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:56:44.183Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:56:44.885Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:56:44.889Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:56:45.219Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:56:45.223Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:56:45.227Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:56:45.296Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 34 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:57:45.338Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:57:45.338Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:57:45.342Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:57:46.047Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:57:46.052Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:57:46.356Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:57:46.360Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:57:46.364Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:57:46.437Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 35 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:58:46.479Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:58:46.480Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:58:46.484Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:58:46.955Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:58:46.959Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:58:47.293Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:58:47.297Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:58:47.301Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:58:47.369Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 36 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T17:59:47.411Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T17:59:47.412Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T17:59:47.416Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T17:59:47.905Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T17:59:47.909Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T17:59:48.255Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T17:59:48.259Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T17:59:48.262Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T17:59:48.331Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 37 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:00:48.360Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:00:48.361Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:00:48.365Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:00:48.891Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:00:48.894Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:00:49.161Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:00:49.165Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:00:49.170Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:00:49.239Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 38 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:01:49.285Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:01:49.286Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:01:49.289Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:01:49.854Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:01:49.858Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:01:50.173Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:01:50.178Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:01:50.182Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:01:50.261Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 39 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:02:50.315Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:02:50.316Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:02:50.320Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:02:51.376Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:02:51.380Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:02:51.771Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:02:51.775Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:02:51.779Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:02:51.849Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 40 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:03:51.908Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:03:51.909Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:03:51.913Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:03:52.588Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:03:52.592Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:03:52.859Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:03:52.863Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:03:52.867Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:03:52.941Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 41 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:04:52.984Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:04:52.985Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:04:52.989Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:04:53.703Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:04:53.707Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:04:54.019Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:04:54.024Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:04:54.028Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:04:54.097Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 42 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:05:54.140Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:05:54.141Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:05:54.145Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:05:54.861Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:05:54.865Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:05:55.309Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:05:55.313Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:05:55.317Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:05:55.388Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 43 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:06:55.438Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:06:55.439Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:06:55.442Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:06:56.427Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:06:56.431Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:06:56.760Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:06:56.765Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:06:56.768Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:06:56.840Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 44 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:07:56.884Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:07:56.885Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:07:56.888Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:07:57.372Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:07:57.375Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:07:57.702Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:07:57.706Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:07:57.709Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:07:57.780Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 45 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:08:57.829Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:08:57.830Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:08:57.834Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:08:58.364Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:08:58.368Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:08:58.604Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:08:58.609Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:08:58.612Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:08:58.698Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 46 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:09:58.738Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:09:58.743Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:09:58.747Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:09:59.462Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:09:59.466Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:09:59.783Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:09:59.787Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:09:59.791Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:09:59.861Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 47 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:10:59.901Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:10:59.902Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:10:59.906Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:11:00.683Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:11:00.686Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:11:01.072Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:11:01.076Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:11:01.080Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:11:01.153Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 48 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:12:01.201Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:12:01.202Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:12:01.206Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:12:02.029Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:12:02.033Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:12:02.370Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:12:02.374Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:12:02.378Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:12:02.449Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 49 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:13:02.508Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:13:02.509Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:13:02.514Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:13:03.194Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:13:03.198Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:13:03.578Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:13:03.583Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:13:03.587Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:13:03.689Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 50 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:14:03.719Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:14:03.720Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:14:03.724Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:14:04.420Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:14:04.423Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:14:04.738Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:14:04.743Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:14:04.747Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:14:04.819Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 51 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:15:04.869Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:15:04.870Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:15:04.874Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:15:05.410Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:15:05.413Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:15:05.647Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:15:05.652Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:15:05.655Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:15:05.758Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 52 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:16:05.804Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:16:05.805Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:16:05.809Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:16:06.366Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:16:06.370Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:16:06.649Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:16:06.654Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:16:06.658Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:16:06.738Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 53 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:17:06.795Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"start","message":"Omega workflow step started: start"}
+{"timestamp":"2026-12-21T18:17:06.796Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"scout","message":"Omega workflow step started: scout"}
+{"timestamp":"2026-12-21T18:17:06.799Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scanning SonarQube project \"KPRAHUL1_sonarshift\" at https://sonarcloud.io"}
+{"timestamp":"2026-12-21T18:17:07.478Z","level":"info","agent":"scout","shiftId":"shift-20261221-172255","message":"Scout complete: 0 actionable issues queued (0 total items)."}
+{"timestamp":"2026-12-21T18:17:07.481Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"fix_and_verify","message":"Omega workflow step started: fix_and_verify"}
+{"timestamp":"2026-12-21T18:17:07.797Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"report","message":"Omega workflow step started: report"}
+{"timestamp":"2026-12-21T18:17:07.801Z","level":"info","agent":"reporter","shiftId":"shift-20261221-172255","message":"Morning report written to D:\\nightshift\\runs\\shift-20261221-172255-morning-report.md and D:\\nightshift\\runs\\shift-20261221-172255-dashboard.html","details":{"webhookSent":false,"opened":0,"failed":0,"skipped":0}}
+{"timestamp":"2026-12-21T18:17:07.805Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","step":"done","message":"Omega workflow step started: done"}
+{"timestamp":"2026-12-21T18:17:07.873Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Cycle 54 complete. Sleeping 60s before next SonarQube check."}
+{"timestamp":"2026-12-21T18:17:39.850Z","level":"info","agent":"orchestrator","shiftId":"shift-20261221-172255","message":"Shift shift-20261221-172255 ended with status \"running\"."}

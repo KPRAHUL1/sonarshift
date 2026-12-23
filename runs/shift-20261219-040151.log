@@ -1,0 +1,1688 @@
+2026-12-19T04:01:52.021Z [INFO] [orchestrator] Starting shift shift-20261219-040151 for project "KPRAHUL1_sonarshift" (duration=6h, dryRun=false)
+2026-12-19T04:01:52.041Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:01:52.047Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:01:52.722Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:01:53.097Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:01:53.116Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:01:53.404Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:01:53.425Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:01:53.432Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:01:53.451Z [INFO] [orchestrator] Cycle 1 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:02:53.474Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:02:53.476Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:02:53.485Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:02:54.461Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:02:54.468Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:02:54.863Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:02:54.871Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:02:54.878Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:02:54.893Z [INFO] [orchestrator] Cycle 2 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:03:54.900Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:03:54.901Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:03:54.908Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:03:56.210Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:03:56.217Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:03:56.609Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:03:56.618Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:03:56.625Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:03:56.640Z [INFO] [orchestrator] Cycle 3 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:04:56.653Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:04:56.654Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:04:56.661Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:04:57.743Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:04:57.758Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:04:58.048Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:04:58.056Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:04:58.062Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:04:58.075Z [INFO] [orchestrator] Cycle 4 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:05:58.084Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:05:58.084Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:05:58.091Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:05:59.497Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:05:59.507Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:06:00.326Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:06:00.334Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:06:00.340Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:06:00.355Z [INFO] [orchestrator] Cycle 5 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:07:00.369Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:07:00.369Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:07:00.375Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:07:00.907Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:07:00.913Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:07:01.175Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:07:01.183Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:07:01.189Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:07:01.205Z [INFO] [orchestrator] Cycle 6 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:08:01.221Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:08:01.222Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:08:01.229Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:08:04.294Z [ERROR] [orchestrator] Omega workflow failed: fetch failed
+2026-12-19T04:10:07.494Z [WARN] [orchestrator] Recovered interrupted shift from PID 15224 -> PID 24504; preserved 0 completed issue(s).
+2026-12-19T04:10:07.520Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:10:07.538Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:10:08.165Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:10:08.184Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:10:08.461Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:10:08.470Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:10:08.476Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:10:08.498Z [INFO] [orchestrator] Cycle 1 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:11:08.508Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:11:08.510Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:11:08.518Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:11:43.331Z [ERROR] [orchestrator] Omega workflow failed: fetch failed
+2026-12-19T04:15:31.274Z [WARN] [orchestrator] Recovered interrupted shift from PID 24504 -> PID 16140; preserved 0 completed issue(s).
+2026-12-19T04:15:31.294Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:15:31.308Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:15:32.132Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:15:32.139Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:15:32.495Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:15:32.502Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:15:32.507Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:15:32.521Z [INFO] [orchestrator] Cycle 1 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:16:32.533Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:16:32.535Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:16:32.542Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:16:33.146Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:16:33.152Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:16:33.411Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:16:33.420Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:16:33.428Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:16:33.452Z [INFO] [orchestrator] Cycle 2 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:17:33.467Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:17:33.468Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:17:33.475Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:17:34.034Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:17:34.090Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:17:34.351Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:17:34.360Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:17:34.366Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:17:34.386Z [INFO] [orchestrator] Cycle 3 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:18:34.398Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:18:34.399Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:18:34.406Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:18:35.425Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:18:35.433Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:18:35.692Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:18:35.700Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:18:35.705Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:18:35.725Z [INFO] [orchestrator] Cycle 4 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:19:35.738Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:19:35.739Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:19:35.746Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:19:36.291Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:19:36.296Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:19:36.570Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:19:36.577Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:19:36.583Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:19:36.603Z [INFO] [orchestrator] Cycle 5 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:20:36.620Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:20:36.621Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:20:36.628Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:20:37.693Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:20:37.701Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:20:37.986Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:20:37.994Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:20:38.000Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:20:38.023Z [INFO] [orchestrator] Cycle 6 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:21:38.029Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:21:38.030Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:21:38.036Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:21:38.934Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:21:38.942Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:21:39.197Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:21:39.206Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:21:39.213Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:21:39.236Z [INFO] [orchestrator] Cycle 7 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:22:39.256Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:22:39.257Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:22:39.264Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:22:39.859Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:22:39.865Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:22:40.276Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:22:40.284Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:22:40.292Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:22:40.316Z [INFO] [orchestrator] Cycle 8 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:23:40.340Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:23:40.341Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:23:40.349Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:23:40.947Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:23:40.953Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:23:41.319Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:23:41.328Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:23:41.335Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:23:41.357Z [INFO] [orchestrator] Cycle 9 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:24:41.378Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:24:41.379Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:24:41.386Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:24:42.340Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:24:42.347Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:24:42.620Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:24:42.644Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:24:42.651Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:24:42.679Z [INFO] [orchestrator] Cycle 10 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:25:42.702Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:25:42.703Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:25:42.710Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:26:07.008Z [WARN] [orchestrator] Transient error during cycle 11: fetch failed. Retrying in 60s.
+2026-12-19T04:27:07.015Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:27:07.016Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:27:07.026Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:27:07.838Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:27:07.844Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:27:08.115Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:27:08.123Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:27:08.131Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:27:08.155Z [INFO] [orchestrator] Cycle 12 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:28:08.165Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:28:08.167Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:28:08.174Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:28:08.733Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:28:08.741Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:28:09.046Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:28:09.072Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:28:09.079Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:28:09.106Z [INFO] [orchestrator] Cycle 13 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:29:09.126Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:29:09.127Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:29:09.137Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:29:10.118Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:29:10.128Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:29:10.457Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:29:10.515Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:29:10.536Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:29:10.622Z [INFO] [orchestrator] Cycle 14 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:30:10.650Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:30:10.651Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:30:10.660Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:30:11.250Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:30:11.259Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:30:11.770Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:30:11.782Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:30:11.793Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:30:11.822Z [INFO] [orchestrator] Cycle 15 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:31:11.844Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:31:11.846Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:31:11.854Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:31:12.432Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:31:12.442Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:31:12.782Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:31:12.792Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:31:12.800Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:31:12.839Z [INFO] [orchestrator] Cycle 16 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:32:12.850Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:32:12.852Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:32:12.865Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:32:13.841Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:32:13.851Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:32:14.123Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:32:14.133Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:32:14.142Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:32:14.179Z [INFO] [orchestrator] Cycle 17 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:33:14.197Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:33:14.198Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:33:14.207Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:33:15.097Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:33:15.106Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:33:15.391Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:33:15.400Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:33:15.408Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:33:15.440Z [INFO] [orchestrator] Cycle 18 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:34:15.457Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:34:15.458Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:34:15.468Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:34:16.410Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:34:16.418Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:34:16.814Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:34:16.824Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:34:16.834Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:34:16.878Z [INFO] [orchestrator] Cycle 19 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:35:16.900Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:35:16.902Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:35:16.912Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:35:19.519Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:35:19.527Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:35:19.815Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:35:19.827Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:35:19.836Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:35:19.879Z [INFO] [orchestrator] Cycle 20 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:36:19.896Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:36:19.897Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:36:19.906Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:36:20.487Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:36:20.496Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:36:20.832Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:36:20.842Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:36:20.850Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:36:20.885Z [INFO] [orchestrator] Cycle 21 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:37:20.910Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:37:20.911Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:37:20.927Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:37:24.011Z [WARN] [orchestrator] Transient error during cycle 22: fetch failed. Retrying in 60s.
+2026-12-19T04:38:24.023Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:38:24.024Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:38:24.034Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:38:24.593Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T04:38:24.604Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T04:38:24.873Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T04:38:24.884Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T04:38:24.892Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T04:38:24.931Z [INFO] [orchestrator] Cycle 23 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T04:53:18.738Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T04:53:18.762Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T04:53:18.945Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T04:53:22.090Z [WARN] [orchestrator] Transient error during cycle 24: fetch failed. Retrying in 60s.
+2026-12-19T05:10:11.941Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:10:11.970Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:10:12.116Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:10:15.409Z [WARN] [orchestrator] Transient error during cycle 25: fetch failed. Retrying in 60s.
+2026-12-19T05:11:15.426Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:11:15.427Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:11:15.441Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:11:18.532Z [WARN] [orchestrator] Transient error during cycle 26: fetch failed. Retrying in 60s.
+2026-12-19T05:12:18.542Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:12:18.544Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:12:18.556Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:12:21.658Z [WARN] [orchestrator] Transient error during cycle 27: fetch failed. Retrying in 60s.
+2026-12-19T05:13:21.661Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:13:21.663Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:13:21.676Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:13:24.748Z [WARN] [orchestrator] Transient error during cycle 28: fetch failed. Retrying in 60s.
+2026-12-19T05:16:45.901Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:16:45.909Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:16:45.970Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:16:49.021Z [WARN] [orchestrator] Transient error during cycle 29: fetch failed. Retrying in 60s.
+2026-12-19T05:17:49.035Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:17:49.036Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:17:49.040Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:17:52.093Z [WARN] [orchestrator] Transient error during cycle 30: fetch failed. Retrying in 60s.
+2026-12-19T05:18:52.105Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:18:52.106Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:18:52.110Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:18:55.164Z [WARN] [orchestrator] Transient error during cycle 31: fetch failed. Retrying in 60s.
+2026-12-19T05:19:55.164Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:19:55.165Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:19:55.169Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:19:58.205Z [WARN] [orchestrator] Transient error during cycle 32: fetch failed. Retrying in 60s.
+2026-12-19T05:20:58.217Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:20:58.217Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:20:58.222Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:21:01.264Z [WARN] [orchestrator] Transient error during cycle 33: fetch failed. Retrying in 60s.
+2026-12-19T05:22:01.269Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:22:01.270Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:22:01.273Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:22:01.798Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:22:01.802Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:22:02.108Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:22:02.112Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:22:02.116Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:22:02.145Z [INFO] [orchestrator] Cycle 34 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:23:02.156Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:23:02.157Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:23:02.161Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:23:02.747Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:23:02.751Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:23:03.019Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:23:03.024Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:23:03.029Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:23:03.048Z [INFO] [orchestrator] Cycle 35 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:24:03.060Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:24:03.061Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:24:03.065Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:24:03.796Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:24:03.801Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:24:04.075Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:24:04.079Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:24:04.082Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:24:04.098Z [INFO] [orchestrator] Cycle 36 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:25:04.117Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:25:04.118Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:25:04.122Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:25:04.677Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:25:04.680Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:25:05.001Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:25:05.005Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:25:05.008Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:25:05.024Z [INFO] [orchestrator] Cycle 37 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:26:05.031Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:26:05.032Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:26:05.035Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:26:05.791Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:26:05.794Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:26:06.123Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:26:06.128Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:26:06.132Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:26:06.149Z [INFO] [orchestrator] Cycle 38 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:27:06.156Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:27:06.156Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:27:06.160Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:27:06.767Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:27:06.770Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:27:07.083Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:27:07.088Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:27:07.092Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:27:07.108Z [INFO] [orchestrator] Cycle 39 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:28:07.125Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:28:07.125Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:28:07.129Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:28:07.744Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:28:07.748Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:28:08.042Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:28:08.046Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:28:08.051Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:28:08.070Z [INFO] [orchestrator] Cycle 40 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:29:08.084Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:29:08.084Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:29:08.088Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:29:09.132Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:29:09.135Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:29:09.399Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:29:09.403Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:29:09.407Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:29:09.425Z [INFO] [orchestrator] Cycle 41 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:30:09.446Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:30:09.446Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:30:09.450Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:30:10.437Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:30:10.441Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:30:10.809Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:30:10.815Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:30:10.819Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:30:10.840Z [INFO] [orchestrator] Cycle 42 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:31:10.860Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:31:10.861Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:31:10.865Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:31:11.402Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:31:11.405Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:31:11.658Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:31:11.664Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:31:11.668Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:31:11.690Z [INFO] [orchestrator] Cycle 43 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:32:11.712Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:32:11.713Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:32:11.717Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:32:12.295Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:32:12.299Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:32:12.558Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:32:12.562Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:32:12.566Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:32:12.587Z [INFO] [orchestrator] Cycle 44 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:33:12.609Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:33:12.610Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:33:12.614Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:33:13.217Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:33:13.221Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:33:13.643Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:33:13.648Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:33:13.652Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:33:13.671Z [INFO] [orchestrator] Cycle 45 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:34:13.689Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:34:13.689Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:34:13.694Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:34:14.478Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:34:14.482Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:34:14.772Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:34:14.777Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:34:14.781Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:34:14.804Z [INFO] [orchestrator] Cycle 46 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:35:14.814Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:35:14.814Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:35:14.819Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:35:15.363Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:35:15.368Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:35:15.732Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:35:15.736Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:35:15.740Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:35:15.763Z [INFO] [orchestrator] Cycle 47 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:36:15.780Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:36:15.781Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:36:15.785Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:36:16.690Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:36:16.694Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:36:17.006Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:36:17.011Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:36:17.015Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:36:17.036Z [INFO] [orchestrator] Cycle 48 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:37:17.053Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:37:17.054Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:37:17.059Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:37:17.653Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:37:17.657Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:37:17.976Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:37:17.981Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:37:17.984Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:37:18.006Z [INFO] [orchestrator] Cycle 49 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:38:18.021Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:38:18.021Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:38:18.026Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:38:18.774Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:38:18.778Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:38:19.097Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:38:19.110Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:38:19.114Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:38:19.135Z [INFO] [orchestrator] Cycle 50 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:39:19.152Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:39:19.153Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:39:19.157Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:39:19.741Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:39:19.745Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:39:20.069Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:39:20.074Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:39:20.078Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:39:20.100Z [INFO] [orchestrator] Cycle 51 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:40:20.118Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:40:20.119Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:40:20.124Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:40:20.847Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:40:20.851Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:40:21.118Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:40:21.123Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:40:21.127Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:40:21.148Z [INFO] [orchestrator] Cycle 52 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:41:21.162Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:41:21.163Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:41:21.172Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:41:21.977Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:41:21.981Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:41:22.462Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:41:22.466Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:41:22.470Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:41:22.493Z [INFO] [orchestrator] Cycle 53 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:42:22.504Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:42:22.505Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:42:22.510Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:42:23.048Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:42:23.052Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:42:23.414Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:42:23.419Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:42:23.423Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:42:23.451Z [INFO] [orchestrator] Cycle 54 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:43:23.462Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:43:23.463Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:43:23.468Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:43:24.051Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:43:24.055Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:43:24.382Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:43:24.386Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:43:24.390Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:43:24.418Z [INFO] [orchestrator] Cycle 55 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:44:24.430Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:44:24.431Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:44:24.436Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:44:24.975Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:44:24.979Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:44:25.234Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:44:25.238Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:44:25.242Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:44:25.269Z [INFO] [orchestrator] Cycle 56 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:45:25.279Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:45:25.280Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:45:25.284Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:45:25.973Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:45:25.977Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:45:26.244Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:45:26.248Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:45:26.252Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:45:26.275Z [INFO] [orchestrator] Cycle 57 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:46:26.292Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:46:26.293Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:46:26.297Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:46:27.023Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:46:27.027Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:46:27.439Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:46:27.444Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:46:27.447Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:46:27.474Z [INFO] [orchestrator] Cycle 58 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:47:27.490Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:47:27.491Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:47:27.495Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:47:28.058Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:47:28.062Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:47:28.318Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:47:28.322Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:47:28.326Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:47:28.353Z [INFO] [orchestrator] Cycle 59 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:48:28.371Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:48:28.372Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:48:28.376Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:48:28.927Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:48:28.931Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:48:29.201Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:48:29.206Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:48:29.210Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:48:29.236Z [INFO] [orchestrator] Cycle 60 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:49:29.257Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:49:29.258Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:49:29.262Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:49:29.819Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:49:29.822Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:49:30.088Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:49:30.092Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:49:30.096Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:49:30.127Z [INFO] [orchestrator] Cycle 61 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:50:30.145Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:50:30.145Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:50:30.150Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:50:30.721Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:50:30.725Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:50:31.106Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:50:31.110Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:50:31.114Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:50:31.139Z [INFO] [orchestrator] Cycle 62 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:51:31.155Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:51:31.156Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:51:31.161Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:51:32.062Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:51:32.066Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:51:32.395Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:51:32.400Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:51:32.403Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:51:32.439Z [INFO] [orchestrator] Cycle 63 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:52:32.465Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:52:32.465Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:52:32.470Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:52:33.083Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:52:33.087Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:52:33.364Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:52:33.368Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:52:33.371Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:52:33.408Z [INFO] [orchestrator] Cycle 64 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:53:33.425Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:53:33.426Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:53:33.435Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:53:34.314Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:53:34.318Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:53:34.628Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:53:34.633Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:53:34.638Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:53:34.683Z [INFO] [orchestrator] Cycle 65 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:54:34.712Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:54:34.716Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:54:34.735Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:54:35.569Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:54:35.576Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:54:35.937Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:54:35.969Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:54:35.981Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:54:36.038Z [INFO] [orchestrator] Cycle 66 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:55:36.067Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:55:36.068Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:55:36.076Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:55:36.709Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:55:36.716Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:55:37.078Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:55:37.086Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:55:37.093Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:55:37.149Z [INFO] [orchestrator] Cycle 67 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:56:37.173Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:56:37.175Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:56:37.190Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:56:37.781Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:56:37.788Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:56:38.100Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:56:38.112Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:56:38.122Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:56:38.174Z [INFO] [orchestrator] Cycle 68 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:57:38.211Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:57:38.215Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:57:38.234Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:57:38.801Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:57:38.811Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:57:39.077Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:57:39.085Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:57:39.092Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:57:39.141Z [INFO] [orchestrator] Cycle 69 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:58:39.174Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:58:39.175Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:58:39.184Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:58:40.100Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:58:40.107Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:58:40.406Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:58:40.413Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:58:40.419Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:58:40.461Z [INFO] [orchestrator] Cycle 70 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T05:59:40.478Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T05:59:40.479Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T05:59:40.485Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T05:59:41.134Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T05:59:41.141Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T05:59:41.498Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T05:59:41.504Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T05:59:41.510Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T05:59:41.563Z [INFO] [orchestrator] Cycle 71 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:00:41.593Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:00:41.596Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:00:41.646Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:00:42.699Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:00:42.705Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:00:42.962Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:00:42.969Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:00:42.975Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:00:43.021Z [INFO] [orchestrator] Cycle 72 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:01:43.044Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:01:43.046Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:01:43.053Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:01:43.646Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:01:43.656Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:01:44.198Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:01:44.206Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:01:44.213Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:01:44.281Z [INFO] [orchestrator] Cycle 73 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:02:44.310Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:02:44.312Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:02:44.321Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:02:44.927Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:02:44.935Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:02:45.196Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:02:45.204Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:02:45.210Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:02:45.261Z [INFO] [orchestrator] Cycle 74 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:03:45.282Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:03:45.285Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:03:45.295Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:03:45.843Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:03:45.849Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:03:46.245Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:03:46.253Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:03:46.259Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:03:46.302Z [INFO] [orchestrator] Cycle 75 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:04:46.326Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:04:46.327Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:04:46.335Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:04:47.176Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:04:47.183Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:04:47.457Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:04:47.467Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:04:47.475Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:04:47.556Z [INFO] [orchestrator] Cycle 76 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:05:47.587Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:05:47.589Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:05:47.604Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:05:48.412Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:05:48.418Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:05:48.728Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:05:48.735Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:05:48.742Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:05:48.799Z [INFO] [orchestrator] Cycle 77 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:06:48.849Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:06:48.856Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:06:48.881Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:06:49.468Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:06:49.475Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:06:49.907Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:06:49.919Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:06:49.927Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:06:49.971Z [INFO] [orchestrator] Cycle 78 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:07:50.001Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:07:50.003Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:07:50.018Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:07:50.600Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:07:50.607Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:07:51.091Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:07:51.101Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:07:51.111Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:07:51.163Z [INFO] [orchestrator] Cycle 79 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:08:51.181Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:08:51.182Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:08:51.189Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:08:52.131Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:08:52.141Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:08:52.441Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:08:52.447Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:08:52.454Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:08:52.499Z [INFO] [orchestrator] Cycle 80 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:09:52.535Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:09:52.539Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:09:52.560Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:09:53.457Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:09:53.467Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:09:53.758Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:09:53.770Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:09:53.789Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:09:53.882Z [INFO] [orchestrator] Cycle 81 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:10:53.905Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:10:53.908Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:10:53.920Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:10:54.598Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:10:54.609Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:10:54.889Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:10:54.897Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:10:54.903Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:10:54.969Z [INFO] [orchestrator] Cycle 82 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:11:55.005Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:11:55.008Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:11:55.022Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:11:55.635Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:11:55.643Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:11:55.914Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:11:55.921Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:11:55.928Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:11:55.986Z [INFO] [orchestrator] Cycle 83 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:12:56.005Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:12:56.006Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:12:56.012Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:12:56.673Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:12:56.684Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:12:56.995Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:12:56.999Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:12:57.004Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:12:57.040Z [INFO] [orchestrator] Cycle 84 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:13:57.060Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:13:57.061Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:13:57.079Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:13:58.008Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:13:58.012Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:13:58.341Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:13:58.346Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:13:58.349Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:13:58.376Z [INFO] [orchestrator] Cycle 85 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:14:58.394Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:14:58.395Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:14:58.401Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:14:59.253Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:14:59.257Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:14:59.530Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:14:59.534Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:14:59.538Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:14:59.578Z [INFO] [orchestrator] Cycle 86 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:15:59.597Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:15:59.599Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:15:59.604Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:16:00.131Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:16:00.134Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:16:00.416Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:16:00.421Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:16:00.425Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:16:00.453Z [INFO] [orchestrator] Cycle 87 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:17:00.474Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:17:00.475Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:17:00.480Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:17:01.056Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:17:01.059Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:17:01.427Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:17:01.432Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:17:01.436Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:17:01.469Z [INFO] [orchestrator] Cycle 88 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:18:01.491Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:18:01.492Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:18:01.497Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:18:02.318Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:18:02.322Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:18:02.566Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:18:02.572Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:18:02.576Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:18:02.612Z [INFO] [orchestrator] Cycle 89 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:19:02.625Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:19:02.626Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:19:02.634Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:19:03.200Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:19:03.204Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:19:03.624Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:19:03.629Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:19:03.633Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:19:03.669Z [INFO] [orchestrator] Cycle 90 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:20:03.704Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:20:03.705Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:20:03.710Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:20:04.300Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:20:04.304Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:20:04.749Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:20:04.753Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:20:04.757Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:20:04.791Z [INFO] [orchestrator] Cycle 91 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:21:04.800Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:21:04.801Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:21:04.805Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:21:05.535Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:21:05.540Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:21:05.859Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:21:05.864Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:21:05.868Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:21:05.914Z [INFO] [orchestrator] Cycle 92 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:22:05.935Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:22:05.936Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:22:05.942Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:22:06.506Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:22:06.510Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:22:06.760Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:22:06.765Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:22:06.769Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:22:06.808Z [INFO] [orchestrator] Cycle 93 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:23:06.816Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:23:06.816Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:23:06.821Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:23:07.444Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:23:07.450Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:23:07.790Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:23:07.794Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:23:07.798Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:23:07.843Z [INFO] [orchestrator] Cycle 94 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:24:07.867Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:24:07.868Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:24:07.876Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:24:08.587Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:24:08.591Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:24:08.839Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:24:08.843Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:24:08.847Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:24:08.886Z [INFO] [orchestrator] Cycle 95 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:25:08.901Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:25:08.902Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:25:08.905Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:25:09.864Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:25:09.869Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:25:10.148Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:25:10.154Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:25:10.158Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:25:10.205Z [INFO] [orchestrator] Cycle 96 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:26:10.221Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:26:10.222Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:26:10.227Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:26:10.980Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:26:10.984Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:26:11.241Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:26:11.246Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:26:11.250Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:26:11.296Z [INFO] [orchestrator] Cycle 97 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:27:11.317Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:27:11.318Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:27:11.322Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:27:11.884Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:27:11.888Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:27:12.279Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:27:12.284Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:27:12.288Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:27:12.339Z [INFO] [orchestrator] Cycle 98 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:28:12.369Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:28:12.370Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:28:12.375Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:28:13.069Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:28:13.074Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:28:13.330Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:28:13.334Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:28:13.338Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:28:13.373Z [INFO] [orchestrator] Cycle 99 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:29:13.388Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:29:13.389Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:29:13.393Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:29:13.937Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:29:13.941Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:29:14.294Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:29:14.300Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:29:14.305Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:29:14.366Z [INFO] [orchestrator] Cycle 100 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:30:14.388Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:30:14.389Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:30:14.396Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:30:14.990Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:30:14.994Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:30:15.297Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:30:15.303Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:30:15.307Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:30:15.346Z [INFO] [orchestrator] Cycle 101 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:31:15.370Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:31:15.371Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:31:15.375Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:31:16.111Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:31:16.117Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:31:16.443Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:31:16.448Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:31:16.452Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:31:16.504Z [INFO] [orchestrator] Cycle 102 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:32:16.523Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:32:16.524Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:32:16.529Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:32:17.233Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:32:17.238Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:32:17.725Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:32:17.730Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:32:17.734Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:32:17.770Z [INFO] [orchestrator] Cycle 103 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:33:17.786Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:33:17.787Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:33:17.792Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:33:18.836Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:33:18.840Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:33:19.096Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:33:19.101Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:33:19.105Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:33:19.150Z [INFO] [orchestrator] Cycle 104 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:34:19.165Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:34:19.166Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:34:19.169Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:34:19.716Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:34:19.720Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:34:20.126Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:34:20.131Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:34:20.135Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:34:20.179Z [INFO] [orchestrator] Cycle 105 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:35:20.200Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:35:20.200Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:35:20.207Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:35:20.915Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:35:20.920Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:35:21.247Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:35:21.252Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:35:21.256Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:35:21.310Z [INFO] [orchestrator] Cycle 106 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:36:21.332Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:36:21.333Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:36:21.337Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:36:22.284Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:36:22.291Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:36:22.993Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:36:22.998Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:36:23.003Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:36:23.058Z [INFO] [orchestrator] Cycle 107 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:37:23.075Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:37:23.076Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:37:23.082Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:37:23.763Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:37:23.767Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:37:24.122Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:37:24.128Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:37:24.133Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:37:24.175Z [INFO] [orchestrator] Cycle 108 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:38:24.197Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:38:24.198Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:38:24.203Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:38:24.761Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:38:24.765Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:38:25.094Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:38:25.104Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:38:25.110Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:38:25.162Z [INFO] [orchestrator] Cycle 109 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:39:25.187Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:39:25.187Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:39:25.192Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:39:25.781Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:39:25.784Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:39:26.053Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:39:26.058Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:39:26.062Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:39:26.112Z [INFO] [orchestrator] Cycle 110 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:40:26.127Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:40:26.128Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:40:26.132Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:40:26.840Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:40:26.844Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:40:27.250Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:40:27.254Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:40:27.257Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:40:27.292Z [INFO] [orchestrator] Cycle 111 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:41:27.323Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:41:27.323Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:41:27.327Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:41:27.898Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:41:27.902Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:41:28.163Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:41:28.167Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:41:28.171Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:41:28.220Z [INFO] [orchestrator] Cycle 112 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:42:28.244Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:42:28.244Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:42:28.248Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:42:28.829Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:42:28.836Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:42:29.250Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:42:29.254Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:42:29.258Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:42:29.292Z [INFO] [orchestrator] Cycle 113 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:43:29.313Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:43:29.313Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:43:29.318Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:43:30.048Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:43:30.053Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:43:30.351Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:43:30.356Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:43:30.361Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:43:30.409Z [INFO] [orchestrator] Cycle 114 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:44:30.436Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:44:30.438Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:44:30.442Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:44:31.002Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:44:31.005Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:44:31.296Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:44:31.300Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:44:31.303Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:44:31.338Z [INFO] [orchestrator] Cycle 115 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:45:31.364Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:45:31.364Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:45:31.369Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:45:32.129Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:45:32.133Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:45:32.460Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:45:32.464Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:45:32.467Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:45:32.504Z [INFO] [orchestrator] Cycle 116 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:46:32.522Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:46:32.523Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:46:32.527Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:46:33.089Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:46:33.093Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:46:33.424Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:46:33.429Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:46:33.433Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:46:33.483Z [INFO] [orchestrator] Cycle 117 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:47:33.502Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:47:33.503Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:47:33.507Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:47:34.544Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:47:34.549Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:47:34.809Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:47:34.813Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:47:34.816Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:47:34.850Z [INFO] [orchestrator] Cycle 118 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:48:34.880Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:48:34.881Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:48:34.887Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:48:35.771Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:48:35.774Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:48:36.140Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:48:36.149Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:48:36.158Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:48:36.204Z [INFO] [orchestrator] Cycle 119 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:49:36.235Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:49:36.236Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:49:36.242Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:49:36.815Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:49:36.819Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:49:37.063Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:49:37.068Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:49:37.073Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:49:37.122Z [INFO] [orchestrator] Cycle 120 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:50:37.161Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:50:37.163Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:50:37.173Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:50:37.791Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:50:37.797Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:50:38.098Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:50:38.103Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:50:38.109Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:50:38.165Z [INFO] [orchestrator] Cycle 121 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:51:38.193Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:51:38.195Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:51:38.200Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:51:38.868Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:51:38.874Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:51:39.179Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:51:39.186Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:51:39.190Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:51:39.240Z [INFO] [orchestrator] Cycle 122 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:52:39.267Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:52:39.268Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:52:39.274Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:52:40.457Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:52:40.461Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:52:40.724Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:52:40.729Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:52:40.734Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:52:40.782Z [INFO] [orchestrator] Cycle 123 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:53:40.811Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:53:40.811Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:53:40.820Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:53:41.407Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:53:41.411Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:53:41.658Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:53:41.663Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:53:41.667Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:53:41.717Z [INFO] [orchestrator] Cycle 124 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:54:41.750Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:54:41.751Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:54:41.759Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:54:45.054Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:54:45.058Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:54:45.521Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:54:45.525Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:54:45.528Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:54:45.565Z [INFO] [orchestrator] Cycle 125 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:55:45.582Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:55:45.583Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:55:45.588Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:55:46.242Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:55:46.247Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:55:46.496Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:55:46.500Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:55:46.503Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:55:46.544Z [INFO] [orchestrator] Cycle 126 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:56:46.571Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:56:46.572Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:56:46.576Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:56:47.183Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:56:47.188Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:56:47.444Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:56:47.448Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:56:47.452Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:56:47.500Z [INFO] [orchestrator] Cycle 127 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:57:47.521Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:57:47.523Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:57:47.529Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:57:48.310Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:57:48.315Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:57:48.576Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:57:48.581Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:57:48.584Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:57:48.627Z [INFO] [orchestrator] Cycle 128 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:58:48.655Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:58:48.656Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:58:48.661Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:58:49.265Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:58:49.269Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:58:49.573Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:58:49.578Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:58:49.582Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:58:49.626Z [INFO] [orchestrator] Cycle 129 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T06:59:49.648Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T06:59:49.649Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T06:59:49.654Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T06:59:50.225Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T06:59:50.229Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T06:59:50.546Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T06:59:50.550Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T06:59:50.554Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T06:59:50.591Z [INFO] [orchestrator] Cycle 130 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:00:50.612Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:00:50.614Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:00:50.618Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:00:51.188Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:00:51.192Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:00:51.495Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:00:51.500Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:00:51.504Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:00:51.540Z [INFO] [orchestrator] Cycle 131 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:01:51.557Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:01:51.558Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:01:51.563Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:01:52.311Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:01:52.315Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:01:52.634Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:01:52.639Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:01:52.643Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:01:52.680Z [INFO] [orchestrator] Cycle 132 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:02:52.703Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:02:52.705Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:02:52.709Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:02:53.472Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:02:53.476Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:02:53.762Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:02:53.767Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:02:53.770Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:02:53.817Z [INFO] [orchestrator] Cycle 133 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:03:53.838Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:03:53.839Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:03:53.843Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:03:54.466Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:03:54.471Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:03:54.875Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:03:54.880Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:03:54.884Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:03:54.933Z [INFO] [orchestrator] Cycle 134 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:04:54.959Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:04:54.960Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:04:54.965Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:04:55.674Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:04:55.679Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:04:56.005Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:04:56.010Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:04:56.015Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:04:56.065Z [INFO] [orchestrator] Cycle 135 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:05:56.104Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:05:56.108Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:05:56.120Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:05:56.691Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:05:56.697Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:05:56.961Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:05:56.967Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:05:56.971Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:05:57.042Z [INFO] [orchestrator] Cycle 136 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:06:57.072Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:06:57.073Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:06:57.079Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:06:57.715Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:06:57.795Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:06:58.244Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:06:58.299Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:06:58.334Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:06:58.444Z [INFO] [orchestrator] Cycle 137 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:07:58.475Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:07:58.475Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:07:58.520Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:07:59.370Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:07:59.375Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:07:59.692Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:07:59.698Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:07:59.702Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:07:59.762Z [INFO] [orchestrator] Cycle 138 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:08:59.793Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:08:59.795Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:08:59.800Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:09:00.474Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:09:00.482Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:09:00.796Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:09:00.800Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:09:00.804Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:09:00.867Z [INFO] [orchestrator] Cycle 139 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:10:00.910Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:10:00.911Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:10:00.917Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:10:01.509Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:10:01.513Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:10:01.927Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:10:01.934Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:10:01.939Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:10:02.034Z [INFO] [orchestrator] Cycle 140 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:11:02.074Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:11:02.075Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:11:02.080Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:11:02.730Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:11:02.736Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:11:03.052Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:11:03.057Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:11:03.060Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:11:03.123Z [INFO] [orchestrator] Cycle 141 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:12:03.156Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:12:03.156Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:12:03.161Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:12:03.723Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:12:03.728Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:12:04.038Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:12:04.043Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:12:04.046Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:12:04.093Z [INFO] [orchestrator] Cycle 142 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:13:04.114Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:13:04.114Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:13:04.120Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:13:04.768Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:13:04.772Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:13:05.135Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:13:05.140Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:13:05.145Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:13:05.204Z [INFO] [orchestrator] Cycle 143 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:14:05.227Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:14:05.228Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:14:05.233Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:14:06.244Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:14:06.249Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:14:06.568Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:14:06.572Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:14:06.576Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:14:06.624Z [INFO] [orchestrator] Cycle 144 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:15:06.650Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:15:06.651Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:15:06.656Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:15:07.329Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:15:07.334Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:15:07.851Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:15:07.856Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:15:07.860Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:15:07.914Z [INFO] [orchestrator] Cycle 145 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:16:07.931Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:16:07.932Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:16:07.938Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:16:08.482Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:16:08.486Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:16:08.805Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:16:08.809Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:16:08.813Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:16:08.876Z [INFO] [orchestrator] Cycle 146 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:17:08.908Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:17:08.909Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:17:08.914Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:17:09.613Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:17:09.617Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:17:09.882Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:17:09.887Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:17:09.891Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:17:09.939Z [INFO] [orchestrator] Cycle 147 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:18:09.981Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:18:09.982Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:18:09.986Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:18:10.550Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:18:10.554Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:18:10.884Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:18:10.888Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:18:10.892Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:18:10.941Z [INFO] [orchestrator] Cycle 148 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:19:10.963Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:19:10.964Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:19:10.969Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:19:11.561Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:19:11.565Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:19:11.857Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:19:11.861Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:19:11.866Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:19:11.915Z [INFO] [orchestrator] Cycle 149 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:20:11.947Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:20:11.948Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:20:11.952Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:20:12.507Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:20:12.511Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:20:12.765Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:20:12.769Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:20:12.773Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:20:12.822Z [INFO] [orchestrator] Cycle 150 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:21:12.851Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:21:12.852Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:21:12.857Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:21:13.619Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:21:13.624Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:21:13.934Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:21:13.938Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:21:13.942Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:21:13.992Z [INFO] [orchestrator] Cycle 151 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:22:14.021Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:22:14.022Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:22:14.027Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:22:14.740Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:22:14.747Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:22:15.064Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:22:15.068Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:22:15.072Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:22:15.125Z [INFO] [orchestrator] Cycle 152 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:23:15.147Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:23:15.148Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:23:15.152Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:23:15.739Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:23:15.743Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:23:16.021Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:23:16.025Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:23:16.029Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:23:16.078Z [INFO] [orchestrator] Cycle 153 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:24:16.110Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:24:16.111Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:24:16.116Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:24:16.989Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:24:16.993Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:24:17.311Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:24:17.315Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:24:17.319Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:24:17.390Z [INFO] [orchestrator] Cycle 154 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:25:17.426Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:25:17.427Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:25:17.436Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:25:18.099Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:25:18.103Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:25:18.374Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:25:18.379Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:25:18.382Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:25:18.426Z [INFO] [orchestrator] Cycle 155 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:26:18.450Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:26:18.451Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:26:18.459Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:26:18.980Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:26:18.984Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:26:19.229Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:26:19.233Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:26:19.236Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:26:19.282Z [INFO] [orchestrator] Cycle 156 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:27:19.329Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:27:19.330Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:27:19.335Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:27:20.020Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:27:20.025Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:27:20.353Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:27:20.357Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:27:20.361Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:27:20.407Z [INFO] [orchestrator] Cycle 157 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:28:20.434Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:28:20.434Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:28:20.439Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:28:21.142Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:28:21.146Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:28:21.386Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:28:21.391Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:28:21.395Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:28:21.448Z [INFO] [orchestrator] Cycle 158 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:29:21.484Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:29:21.484Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:29:21.489Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:29:22.106Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:29:22.110Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:29:22.426Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:29:22.431Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:29:22.435Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:29:22.493Z [INFO] [orchestrator] Cycle 159 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:30:22.517Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:30:22.518Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:30:22.522Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:30:23.409Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:30:23.413Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:30:23.709Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:30:23.714Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:30:23.717Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:30:23.774Z [INFO] [orchestrator] Cycle 160 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:32:29.463Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:32:29.464Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:32:29.470Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:32:30.080Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:32:30.084Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:32:30.326Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:32:30.331Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:32:30.334Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:32:30.391Z [INFO] [orchestrator] Cycle 161 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:33:30.437Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:33:30.438Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:33:30.447Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:33:31.021Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:33:31.024Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:33:31.280Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:33:31.284Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:33:31.288Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:33:31.351Z [INFO] [orchestrator] Cycle 162 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:34:31.390Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:34:31.391Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:34:31.400Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:34:32.026Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:34:32.030Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:34:32.358Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:34:32.363Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:34:32.366Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:34:32.417Z [INFO] [orchestrator] Cycle 163 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:35:32.442Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:35:32.443Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:35:32.447Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:35:32.984Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:35:32.987Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:35:33.399Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:35:33.404Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:35:33.408Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:35:33.463Z [INFO] [orchestrator] Cycle 164 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:36:33.498Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:36:33.499Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:36:33.503Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:36:34.124Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:36:34.127Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:36:34.442Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:36:34.447Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:36:34.451Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:36:34.502Z [INFO] [orchestrator] Cycle 165 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:37:34.525Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:37:34.526Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:37:34.530Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:37:35.058Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:37:35.062Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:37:35.388Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:37:35.393Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:37:35.397Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:37:35.451Z [INFO] [orchestrator] Cycle 166 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:40:05.036Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:40:05.037Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:40:05.050Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:40:05.700Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:40:05.704Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:40:05.987Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:40:05.991Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:40:05.995Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:40:06.048Z [INFO] [orchestrator] Cycle 167 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:41:06.109Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:41:06.115Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:41:06.129Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:41:06.730Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:41:06.737Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:41:07.026Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:41:07.034Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:41:07.041Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:41:07.166Z [INFO] [orchestrator] Cycle 168 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:42:07.213Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:42:07.214Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:42:07.230Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:42:08.073Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:42:08.080Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:42:08.346Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:42:08.354Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:42:08.361Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:42:08.484Z [INFO] [orchestrator] Cycle 169 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:43:08.529Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:43:08.531Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:43:08.550Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:43:09.162Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:43:09.170Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:43:09.517Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:43:09.525Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:43:09.532Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:43:09.630Z [INFO] [orchestrator] Cycle 170 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:44:09.677Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:44:09.678Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:44:09.693Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:44:10.876Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:44:10.881Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:44:11.204Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:44:11.222Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:44:11.233Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:44:11.312Z [INFO] [orchestrator] Cycle 171 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:45:11.369Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:45:11.370Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:45:11.386Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:45:12.053Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:45:12.058Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:45:12.317Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:45:12.323Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:45:12.414Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:45:12.532Z [INFO] [orchestrator] Cycle 172 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:46:12.591Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:46:12.592Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:46:12.607Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:46:13.353Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:46:13.359Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:46:13.623Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:46:13.630Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:46:13.637Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:46:13.712Z [INFO] [orchestrator] Cycle 173 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:47:13.831Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:47:13.833Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:47:13.842Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:47:14.431Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:47:14.437Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:47:14.789Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:47:14.797Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:47:14.803Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:47:14.890Z [INFO] [orchestrator] Cycle 174 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:48:14.947Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:48:14.948Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:48:14.963Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:48:15.943Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:48:15.950Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:48:16.218Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:48:16.225Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:48:16.231Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:48:16.319Z [INFO] [orchestrator] Cycle 175 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:49:16.372Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:49:16.376Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:49:16.391Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:49:17.259Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:49:17.265Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:49:17.523Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:49:17.532Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:49:17.538Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:49:17.626Z [INFO] [orchestrator] Cycle 176 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:50:17.696Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:50:17.697Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:50:17.713Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:50:18.295Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:50:18.302Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:50:18.608Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:50:18.615Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:50:18.621Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:50:18.706Z [INFO] [orchestrator] Cycle 177 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:51:18.752Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:51:18.755Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:51:18.765Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:51:19.329Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:51:19.335Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:51:19.597Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:51:19.605Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:51:19.612Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:51:19.696Z [INFO] [orchestrator] Cycle 178 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:52:19.764Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:52:19.766Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:52:19.786Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:52:20.459Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:52:20.466Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:52:20.814Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:52:20.822Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:52:20.829Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:52:20.966Z [INFO] [orchestrator] Cycle 179 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:53:21.021Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:53:21.022Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:53:21.039Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:53:21.629Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:53:21.636Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:53:22.111Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:53:22.120Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:53:22.127Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:53:22.224Z [INFO] [orchestrator] Cycle 180 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:54:22.282Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:54:22.284Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:54:22.297Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:54:22.890Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:54:22.896Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:54:23.262Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:54:23.269Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:54:23.276Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:54:23.357Z [INFO] [orchestrator] Cycle 181 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:55:23.422Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:55:23.423Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:55:23.431Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:55:24.278Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:55:24.285Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:55:24.578Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:55:24.586Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:55:24.593Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:55:24.712Z [INFO] [orchestrator] Cycle 182 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:56:24.762Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:56:24.766Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:56:24.785Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:56:25.348Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:56:25.354Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:56:25.623Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:56:25.631Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:56:25.638Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:56:25.726Z [INFO] [orchestrator] Cycle 183 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:57:25.796Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:57:25.798Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:57:25.813Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:57:26.643Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:57:26.649Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:57:27.024Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:57:27.032Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:57:27.038Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:57:27.151Z [INFO] [orchestrator] Cycle 184 complete. Sleeping 60s before next SonarQube check.
+2026-12-19T07:58:27.210Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-19T07:58:27.211Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-19T07:58:27.225Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-19T07:58:27.978Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-19T07:58:27.986Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-19T07:58:28.236Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-19T07:58:28.244Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-19T07:58:28.250Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-19T07:58:28.333Z [INFO] [orchestrator] Cycle 185 complete. Sleeping 60s before next SonarQube check.
+2026-12-21T17:21:05.769Z [WARN] [orchestrator] Recovered interrupted shift from PID 16140 -> PID 17284; preserved 0 completed issue(s).
+2026-12-21T17:21:05.805Z [INFO] [orchestrator] (start) Omega workflow step started: start
+2026-12-21T17:21:05.808Z [INFO] [orchestrator] (scout) Omega workflow step started: scout
+2026-12-21T17:21:05.824Z [INFO] [scout] Scanning SonarQube project "KPRAHUL1_sonarshift" at https://sonarcloud.io
+2026-12-21T17:21:06.407Z [INFO] [scout] Scout complete: 0 actionable issues queued (0 total items).
+2026-12-21T17:21:06.411Z [INFO] [orchestrator] (fix_and_verify) Omega workflow step started: fix_and_verify
+2026-12-21T17:21:06.681Z [INFO] [orchestrator] (report) Omega workflow step started: report
+2026-12-21T17:21:06.686Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-21T17:21:06.689Z [INFO] [orchestrator] (done) Omega workflow step started: done
+2026-12-21T17:21:06.743Z [INFO] [reporter] Morning report written to D:\nightshift\runs\shift-20261219-040151-morning-report.md and D:\nightshift\runs\shift-20261219-040151-dashboard.html
+2026-12-21T17:21:06.744Z [INFO] [orchestrator] Shift shift-20261219-040151 ended with status "completed".

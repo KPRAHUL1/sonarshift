@@ -239,6 +239,37 @@ export async function runNightShift(
     if (runOutput.status === "failed") {
       const failedStep = runOutput.steps.find((s) => s.status === "failed");
       const errMsg = failedStep?.error || runOutput.statusReason || "Omega workflow run failed";
+      const lowerErr = errMsg.toLowerCase();
+      const transientTokens = [
+        "fetch failed",
+        "econnreset",
+        "etimedout",
+        "enotfound",
+        "eai_again",
+        "socket hang up",
+        "429",
+        "500",
+        "502",
+        "503",
+        "504",
+      ];
+      const isTransientNetworkError = transientTokens.some((token) =>
+        lowerErr.includes(token),
+      );
+
+      if (!options.once && isTransientNetworkError && Date.now() < shiftEndMs && !options.signal?.aborted) {
+        state.currentWorkflowRunId = undefined;
+        await store.save(state);
+        const remainingMs = Math.max(0, shiftEndMs - Date.now());
+        const waitMs = Math.min(config.pollIntervalMs, remainingMs);
+        await logger.warn(
+          "orchestrator",
+          `Transient error during cycle ${cycle}: ${errMsg}. Retrying in ${Math.round(waitMs / 1000)}s.`,
+        );
+        await sleep(waitMs, options.signal);
+        continue;
+      }
+
       await logger.error("orchestrator", `Omega workflow failed: ${errMsg}`);
       throw new Error(`Omega workflow failed: ${errMsg}`);
     }
